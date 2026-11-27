@@ -195,6 +195,7 @@ __all__ = (
     "ConvNeXtV2_Block",
     "ConvNeXtV2_Stem",
     "ConvNeXtV2_Stage",
+    "TimmBackbone",
 )
 
 from .custom_modules import (
@@ -204,3 +205,4 @@ from .custom_modules import (
     ConvNeXtV2_Stem,
     ConvNeXtV2_Stage,
 )
+from .timm_backbone import TimmBackbone

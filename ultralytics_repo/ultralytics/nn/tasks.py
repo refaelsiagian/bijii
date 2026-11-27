@@ -78,6 +78,7 @@ from ultralytics.nn.modules import (
     ConvNeXtV2_Stage,
     ConvNeXtV2_Block,
     GRN,
+    TimmBackbone,
     WorldDetect,
     YOLOEDetect,
     YOLOESegment,
@@ -2250,7 +2251,7 @@ def parse_model(d, ch, verbose=True):
             args = [c1, c2, *args[1:]]
         elif m is CBFuse:
             c2 = ch[f[-1]]
-        elif m in frozenset({TorchVision, Index}):
+        elif m in frozenset({TorchVision, Index, TimmBackbone}):
             c2 = args[0]
             c1 = ch[f]
             args = [*args[1:]]
