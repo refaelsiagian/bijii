@@ -1,8 +1,13 @@
-# Konfigurasi Dataset Biji Fabaceae
-path: dataset
-train: train/images
-val: valid/images
-test: test/images
+train: ../train/images
+val: ../valid/images
+test: ../test/images
 
-nc: 2
-names: ['Albizia lophantha', 'Clitoria ternatea']
+nc: 11
+names: ['Abrus precatorius', 'Acacia caffra', 'Albizia lophantha', 'Anadenanthera peregrina', 'Cajanus cajan', 'Centrosema pubescens', 'Clitoria ternatea', 'Dalbergia latifolia', 'Sesbania grandiflora', 'Vachellia farnesiana', 'Vigna marina']
+
+roboflow:
+  workspace: refaels-workspace-njhgy
+  project: fabaceae-seed-identification-and
+  version: dataset
+  license: Private
+  url: https://app.roboflow.com/refaels-workspace-njhgy/fabaceae-seed-identification-and/dataset
